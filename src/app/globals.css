@@ -1,26 +1,90 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #0f172a, #1e1b4b); /* dark blue & purple */
+  color: #e0e7ff;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #3b82f6, #9333ea); /* blue to purple */
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #60a5fa;
+}
+
+header h1 {
+  font-size: 34px;
+  color: #fff;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Navigation */
+nav {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f0f9ff;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #9333ea;
+  color: #a78bfa;
+}
+
+/* Main */
+main {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 30px;
+  color: #93c5fd;
+  margin-bottom: 15px;
+}
+
+/* Button */
+button {
+  background: linear-gradient(90deg, #3b82f6, #9333ea);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  padding: 14px 35px;
+  margin-top: 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #2563eb, #7e22ce);
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: #111827;
+  text-align: center;
+  padding: 18px;
+  border-top: 3px solid #3b82f6;
+  margin-top: 50px;
+  color: #a78bfa;
 }
